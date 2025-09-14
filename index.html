@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAPS by Taketo | 一点物キャップ</title>
+  <meta name="description" content="一点物のキャップを制作・販売。布と立体を組み合わせた、精霊や生き物の顔をまとえる作品キャップ。">
+  <meta property="og:title" content="CAPS by Taketo | 一点物キャップ">
+  <meta property="og:description" content="一点物のキャップを制作・販売。精霊や生き物の顔をまとえる作品キャップ。">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="images/og.png">
+  <meta name="theme-color" content="#111111">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a href="#" class="logo">CAPS<span>by Taketo</span></a>
+    <nav class="nav">
+      <a href="#about">About</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#order">Order</a>
+      <a href="#contact" class="btn small">Contact</a>
+    </nav>
+    <button class="nav-toggle" aria-label="メニュー" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero" id="top">
+      <div class="hero__inner">
+        <h1>唯一無二を、<br class="sp">かぶる。</h1>
+        <p>布の形とレジンの質感を活かし、<br class="sp">精霊や生き物の「顔」をまとう一点物のキャップ。</p>
+        <div class="hero__cta">
+          <a href="#gallery" class="btn">作品を見る</a>
+          <a href="#order" class="btn ghost">オーダーする（先払い）</a>
+        </div>
+      </div>
+      <picture class="hero__img">
+        <img src="images/placeholder-hero.jpg" alt="一点物キャップのイメージ">
+      </picture>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="cols">
+          <div>
+            <h2>About</h2>
+            <p>
+              CAPS by Taketo はアーティスト菊池虎十（たけと）による一点物キャップのレーベルです。
+              布をまとった立体とエアブラシのグラデーション、レジンの定着により、
+              「顔をまとう」体験をデザインしています。
+            </p>
+            <ul class="spec">
+              <li>・ベース：ユニセックス・フリーサイズ</li>
+              <li>・仕上げ：マット／グロス選択可</li>
+              <li>・価格：<strong>1オーダー ¥24,200（税込）</strong></li>
+              <li>・納期目安：2〜4週間（制作状況による）</li>
+              <li>・送料：<strong>着払い</strong></li>
+            </ul>
+          </div>
+          <div>
+            <img class="rounded" src="images/placeholder-about.jpg" alt="制作風景・素材イメージ">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="gallery section" id="gallery">
+      <div class="container">
+        <h2>Gallery</h2>
+        <p class="sub">最新作やアーカイブから一部をご紹介。</p>
+        <div class="grid" id="gallery-grid"></div>
+      </div>
+    </section>
+
+    <section class="order section" id="order">
+      <div class="container">
+        <h2>Order（先払い）</h2>
+        <p class="sub">価格は <strong>1オーダー ¥24,200（税込）</strong>。<br>内容をご入力の上「決済へ」へ進んでください。決済はStripe（クレジット/Apple Pay/Google Pay）で行われます。送料は<strong>着払い</strong>です。</p>
+        <form class="contact-form" id="order-form">
+          <label>お名前
+            <input type="text" name="name" placeholder="山田 太郎" required>
+          </label>
+          <label>メールアドレス（領収書送付先）
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>電話番号
+            <input type="tel" name="tel" placeholder="090-1234-5678">
+          </label>
+          <label>送り先住所（配送先）
+            <textarea name="address" rows="3" placeholder="〒123-4567 東京都〇〇区〇〇1-2-3" required></textarea>
+          </label>
+          <fieldset>
+            <legend>キャップに描く内容（1つ選択）</legend>
+            <label><input type="radio" name="theme" value="おまかせ" required> おまかせ</label><br>
+            <label><input type="radio" name="theme" value="精霊の顔"> 精霊の顔</label><br>
+            <label><input type="radio" name="theme" value="生き物の顔"> 生き物の顔</label><br>
+            <label><input type="radio" name="theme" value="あなたが大事にしている生き物の顔"> あなたが大事にしている生き物の顔</label>
+          </fieldset>
+          <label>参考画像URL（任意）
+            <input type="url" name="photoUrl" placeholder="画像の共有リンク（任意）">
+          </label>
+          <label>その他ご要望・自由記入欄
+            <textarea name="notes" rows="5" placeholder="色／質感／仕上げ（マット/グロス）など自由にご記入ください。"></textarea>
+          </label>
+          <p class="tiny">※ 送料は着払いです。<br>※ 画像ファイルはこのフォームでは送れません。URL共有か、決済後の自動返信メールに画像添付でご返信ください。</p>
+          <button class="btn" type="submit">決済へ（Stripe）</button>
+          <p id="order-msg" class="tiny"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <p class="sub">ご相談・お仕事のご依頼はこちらから（メール起動）。</p>
+        <form class="contact-form" id="contact-form">
+          <label>お名前
+            <input type="text" name="name" placeholder="山田 太郎" required>
+          </label>
+          <label>メールアドレス
+            <input type="email" name="email" placeholder="you@example.com" required>
+          </label>
+          <label>メッセージ
+            <textarea name="message" rows="6" placeholder="オーダー相談内容やご質問をご記入ください。" required></textarea>
+          </label>
+          <button class="btn" type="submit">メールアプリで送る</button>
+          <p class="tiny">※ 送信ボタンを押すと、お使いのメールアプリが開きます。</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> CAPS by Taketo</small>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,13 @@
+{
+  "name": "caps-site-stripe",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vercel dev",
+    "build": "echo 'Static build'",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "stripe": "^16.0.0"
+  }
+}
